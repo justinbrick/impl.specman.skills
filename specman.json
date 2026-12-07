@@ -1,0 +1,21 @@
+{
+  "impl": {
+    "implements": [
+      {
+        "ref": {
+          "alias": "core",
+          "ref": "v6.1.0",
+          "url": "https://github.com/justinbrick/directory.justin.spec.specman.core.git"
+        }
+      },
+      {
+        "ref": {
+          "alias": "cli",
+          "ref": "v3.0.0",
+          "url": "https://github.com/justinbrick/directory.justin.spec.specman.cli.git"
+        }
+      }
+    ]
+  },
+  "name": "specman.skills"
+}
